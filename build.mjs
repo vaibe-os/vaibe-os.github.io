@@ -14,9 +14,9 @@ const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll(
 const list = (items, render) => items.map(render).join('\n')
 const sh = 'curl -fsSL https://raw.githubusercontent.com/vaibe-os/cli/main/scripts/install.sh | bash'
 const ps = '& ([scriptblock]::Create((irm https://raw.githubusercontent.com/vaibe-os/cli/main/scripts/install.ps1)))'
-const commands = [[sh,sh+' -s -- --revision v0.1.0',sh+' -s -- --revision main'],
-                  [ps,ps+' -Revision v0.1.0',ps+' -Revision main']]
-const create = 'vaibe instance new --harness codex --core github.com/vaibe-os/core@v0.1.0 --package github.com/vaibe-os/project-management@v0.1.0 personal'
+const commands = [[sh,sh+' -s -- --revision v0.2.0',sh+' -s -- --revision main'],
+                  [ps,ps+' -Revision v0.2.0',ps+' -Revision main']]
+const create = 'vaibe instance new --harness codex --core github.com/vaibe-os/core@v0.2.0 --package github.com/vaibe-os/project-management@v0.2.0 personal'
 const languages = Object.keys(locales)
 for (const [lang,t] of Object.entries(locales)) {
   assert.match(lang,/^[a-z]{2}(-[A-Z]{2})?$/)

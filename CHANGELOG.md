@@ -4,6 +4,7 @@
 
 ### Changed
 
+- Use stable v0.2.0 for both the personal and team walkthroughs.
 - Serve both languages at os.vaibe.studio and use the custom domain for search and sharing links.
 
 ### Added

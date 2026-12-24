@@ -66,13 +66,13 @@
   "personal": "Change the plan. Keep the decision.",
   "pintro": "Open Task, Decision and Result in the notebook above. Try the same workshop with Git and an editor with Codex.",
   "steps": [
-    "After installing v0.1.0, create a personal instance. Open the entire personal folder. Run vaibe harness list in its terminal and look for codex enabled.",
+    "After installing v0.2.0, create a personal instance. Open the entire personal folder. Run vaibe harness list in its terminal and look for codex enabled.",
     "Ask your agent to create a Workshop project and an outline task. Record the decision to keep five minutes for questions. Ask for a 20-minute agenda in results/v1/agenda.md and check the timing.",
     "Start a new chat. Ask for a 15-minute version in a separate v2. Open both files. The activities should shrink from 15 minutes to 10, with five minutes for questions in each."
   ],
   "plink": "Personal walkthrough",
   "team": "Hand off a question with just enough context.",
-  "tintro": "Start with a single request between Support and Engineering. Decide who can see it, who checks the evidence and who approves the answer. The team server and device commands require matching development builds from main.",
+  "tintro": "Start with a single request between Support and Engineering. Decide who can see it, who checks the evidence and who approves the answer. Use v0.2.0 for the team server, CLI and packages.",
   "dialog": [
     [
       "Support · R-104",
@@ -90,7 +90,7 @@
   "access": "A maintainer connects two GitLab projects and enables each direction. Invite each device separately. Enrolled members on both sides can read the thread. Panel access alone shows delivery status. The other project’s files stay separate.",
   "tlink": "Connect a teammate and test a reply",
   "install": "Start in your editor.",
-  "intro": "Pick one command for your system. Stable v0.1.0 works for the personal example. For teams choose main, then check for device and message in the help output.",
+  "intro": "Pick one command for your system. Stable v0.2.0 supports both examples. For teams, check for device and message in the help output.",
   "systems": [
     "Linux or macOS",
     "Windows"
@@ -101,11 +101,11 @@
   ],
   "versions": [
     "Latest stable",
-    "Pin v0.1.0",
+    "Pin v0.2.0",
     "Development · main"
   ],
   "check": "Check your installation",
-  "after": "Open a new terminal and check the version and commands. If the branch package is unavailable or behind, build from source.",
+  "after": "Open a new terminal and check the version and commands. If you chose a development branch whose package is unavailable, build from source.",
   "source": "Build from source",
   "copy": "Copy",
   "done": "Copied",
