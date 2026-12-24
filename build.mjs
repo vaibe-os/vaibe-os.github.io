@@ -89,6 +89,11 @@ ${list(items.slice(1,-1),line=>line.includes('|')?`<div class="line">${line.spli
 <div class="installers">${list(commands,(os,i)=>`<div class="platform"><h3>${t.systems[i]}</h3><small>${t.platforms[i]}</small>
 ${list(os,(cmd,j)=> j===0?`<b>${t.versions[j]}</b>${command(cmd)}`:`<details><summary>${t.versions[j]}</summary>${command(cmd)}</details>`)}</div>`)}
 <h3>${t.check}</h3><p>${t.after}</p>${command('vaibe --version')}${command('vaibe --help')}
+<details id="agent-setup"><summary>${t.setup}</summary>
+<p>${t.setupText}</p>
+${list(['codex','claude','codex claude'],(args,i)=>`<b>${t.profiles[i]}</b>${command('vaibe agent install '+args)}`)}
+<p>${t.restart}</p>
+<p>${cta(cli+'#optional-user-setup',t.setupGuide)}</p></details>
 <div class="actions"><a class="more" href="#personal">${t.nav[1]} ↑</a><a class="more" href="#team">${t.nav[2]} ↑</a></div></div>
 </section>
 <section class="split" id="help"><h2>${t.help}</h2><div>${list(t.faq,([q,a])=>`<details><summary>${q}</summary><p>${txt(a)}</p></details>`)}</div></section>

@@ -106,6 +106,15 @@
   ],
   "check": "Check your installation",
   "after": "Open a new terminal and check the version and commands. If you chose a development branch whose package is unavailable, build from source.",
+  "setup": "Optional setup for Codex or Claude Code",
+  "setupText": "To let your agent start vAIbe-OS in an empty folder, run one command below. It adds instructions and the vaibe-start skill to the selected user profiles.",
+  "profiles": [
+    "Codex",
+    "Claude Code",
+    "Both profiles"
+  ],
+  "restart": "Open a new chat in an empty folder and ask the agent to start vAIbe-OS.",
+  "setupGuide": "Profile files and removal",
   "source": "Build from source",
   "copy": "Copy",
   "done": "Copied",

@@ -213,6 +213,13 @@ footer div{gap:12px 18px}
 <details><summary>Версия v0.2.0</summary><div class="command"><code>&amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/vaibe-os/cli/main/scripts/install.ps1))) -Revision v0.2.0</code><button class="copy" type="button" aria-live="polite">Копировать</button></div></details>
 <details><summary>Ветка main</summary><div class="command"><code>&amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/vaibe-os/cli/main/scripts/install.ps1))) -Revision main</code><button class="copy" type="button" aria-live="polite">Копировать</button></div></details></div>
 <h3>Проверка установки</h3><p>Откройте новый терминал и проверьте версию и команды. Если пакет ветки ещё не собрался или устарел, соберите CLI из исходников.</p><div class="command"><code>vaibe --version</code><button class="copy" type="button" aria-live="polite">Копировать</button></div><div class="command"><code>vaibe --help</code><button class="copy" type="button" aria-live="polite">Копировать</button></div>
+<details id="agent-setup"><summary>Дополнительно — настройка Codex или Claude Code</summary>
+<p>Чтобы агент мог помочь с запуском vAIbe-OS в пустой папке, выполните одну из команд ниже. Она добавит инструкцию и навык vaibe-start в выбранные профили пользователя.</p>
+<b>Codex</b><div class="command"><code>vaibe agent install codex</code><button class="copy" type="button" aria-live="polite">Копировать</button></div>
+<b>Claude Code</b><div class="command"><code>vaibe agent install claude</code><button class="copy" type="button" aria-live="polite">Копировать</button></div>
+<b>Оба профиля</b><div class="command"><code>vaibe agent install codex claude</code><button class="copy" type="button" aria-live="polite">Копировать</button></div>
+<p>Откройте новый чат в пустой папке и попросите агента помочь с запуском vAIbe-OS.</p>
+<p><a class="more" href="https://github.com/vaibe-os/cli#optional-user-setup">Какие файлы изменятся и как отменить настройку <span aria-hidden="true">↗</span></a></p></details>
 <div class="actions"><a class="more" href="#personal">Для себя ↑</a><a class="more" href="#team">Для команды ↑</a></div></div>
 </section>
 <section class="split" id="help"><h2>Вопросы</h2><div><details><summary>Где хранятся файлы?</summary><p>Откройте папку инстанса. В ней лежат документы проектов и результаты задач. Сервер для личной работы не нужен. У редактора и поставщика модели свои настройки обработки данных.</p></details>
