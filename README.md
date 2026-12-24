@@ -1,6 +1,6 @@
 # vAIbe-OS website
 
-[English](https://vaibe-os.github.io/) · [Русский](https://vaibe-os.github.io/ru/) · [CLI](https://github.com/vaibe-os/cli)
+[English](https://os.vaibe.studio/) · [Русский](https://os.vaibe.studio/ru/) · [CLI](https://github.com/vaibe-os/cli)
 
 The public site explains personal projects and team handoffs and links to the CLI. GitHub Pages serves the committed `docs/` directory from `main`.
 

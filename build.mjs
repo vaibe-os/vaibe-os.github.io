@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync, mkdirSync, writeFileSync } from 'node:fs'
 import { strict as assert } from 'node:assert'
 
-const base = 'https://vaibe-os.github.io'
+const base = 'https://os.vaibe.studio'
 const org = 'https://github.com/vaibe-os'
 const cli = org + '/cli'
 const links = [cli, cli+'/blob/main/docs/network.md', cli+'/issues', cli+'/blob/main/CONTRIBUTING.md', cli+'/blob/main/LICENSE']
