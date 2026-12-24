@@ -1,0 +1,136 @@
+{
+  "title": "vAIbe-OS — An operating system for working with AI",
+  "desc": "Give your AI agent project files, decisions and rules it can use across sessions. Review the work yourself or hand it to a teammate.",
+  "lang": "English",
+  "nav": [
+    "How it works",
+    "Personal",
+    "Teams",
+    "Install"
+  ],
+  "menu": "Menu",
+  "theme": "Toggle dark theme",
+  "skip": "Skip to content",
+  "tag": "vAIbe-OS   /   Open source",
+  "hero": [
+    "An operating system",
+    "for working with AI."
+  ],
+  "lead": "You set the goal. Your AI agent uses your rules, does the work and checks the result. Projects, decisions and files stay with you, ready for the next session.",
+  "cta": "Install vAIbe-OS",
+  "more": "How it works",
+  "book": "Project notebook",
+  "folder": "personal",
+  "tabs": [
+    "Overview",
+    "Task",
+    "Decision",
+    "Result"
+  ],
+  "notes": [
+    [
+      "Your workspace",
+      "Projects|Workshop",
+      "Agent rules|Core",
+      "Results|1 for review",
+      "Codex enabled"
+    ],
+    [
+      "Plan a workshop",
+      "Help first-time managers practice giving feedback. We have 20 minutes.",
+      "Task created"
+    ],
+    [
+      "Leave time for questions",
+      "Keep the final five minutes open, even if the workshop gets shorter.",
+      "Decision saved"
+    ],
+    [
+      "Workshop agenda",
+      "Introduce a case|03 min",
+      "Practice in pairs|12 min",
+      "Answer questions|05 min",
+      "For review · v1"
+    ]
+  ],
+  "files": [
+    "vaibe.yaml",
+    "tasks/001-outline/README.md",
+    "README.md",
+    "results/v1/agenda.md"
+  ],
+  "how": "One folder holds the work together.",
+  "howText": "vAIbe-OS runs in your AI editor. A command-line tool creates a working folder called an instance. Core rules tell the agent how to clarify a goal and check its work. Install project management to add tasks, plans, meetings and reviews.",
+  "memory": "Why use it if your chat has memory?",
+  "answer": "Open the project folder and you can see exactly what was decided, edit a rule and compare versions. A new agent can read those same files in a different editor. You can also keep working by hand.",
+  "personal": "Change the plan. Keep the decision.",
+  "pintro": "Open Task, Decision and Result in the notebook above. Try the same workshop with Git and an editor with Codex.",
+  "steps": [
+    "After installing v0.1.0, create a personal instance. Open the entire personal folder. Run vaibe harness list in its terminal and look for codex enabled.",
+    "Ask your agent to create a Workshop project and an outline task. Record the decision to keep five minutes for questions. Ask for a 20-minute agenda in results/v1/agenda.md and check the timing.",
+    "Start a new chat. Ask for a 15-minute version in a separate v2. Open both files. The activities should shrink from 15 minutes to 10, with five minutes for questions in each."
+  ],
+  "plink": "Personal walkthrough",
+  "team": "Hand off a question with just enough context.",
+  "tintro": "Start with a single request between Support and Engineering. Decide who can see it, who checks the evidence and who approves the answer. The team server and device commands require matching development builds from main.",
+  "dialog": [
+    [
+      "Support · R-104",
+      "“A payment is missing from the report. What can we tell the customer?”"
+    ],
+    [
+      "Engineering · Tracker comment",
+      "“The consultant says the last sync ran at 10:12, before payment. We still need to check the next run.”"
+    ],
+    [
+      "Support · Review",
+      "Open the reply linked to R-104. Confirm the source and next check before responding. The cause and resolution date are still unknown."
+    ]
+  ],
+  "access": "A maintainer connects two GitLab projects and enables each direction. Invite each device separately. Enrolled members on both sides can read the thread. Panel access alone shows delivery status. The other project’s files stay separate.",
+  "tlink": "Connect a teammate and test a reply",
+  "install": "Start in your editor.",
+  "intro": "Pick one command for your system. Stable v0.1.0 works for the personal example. For teams choose main, then check for device and message in the help output.",
+  "systems": [
+    "Linux or macOS",
+    "Windows"
+  ],
+  "platforms": [
+    "Debian or Ubuntu on amd64 · macOS on Apple Silicon",
+    "PowerShell · Windows x64"
+  ],
+  "versions": [
+    "Latest stable",
+    "Pin v0.1.0",
+    "Development · main"
+  ],
+  "check": "Check your installation",
+  "after": "Open a new terminal and check the version and commands. If the branch package is unavailable or behind, build from source.",
+  "source": "Build from source",
+  "copy": "Copy",
+  "done": "Copied",
+  "error": "Select the command and copy it manually.",
+  "help": "Questions",
+  "faq": [
+    [
+      "Where are my files?",
+      "Open your instance folder. Project documents and results are ordinary files. The team server is optional. Your AI editor and model provider still have their own data settings."
+    ],
+    [
+      "Can I use a different editor?",
+      "Yes. Add its integration with the CLI and open the same folder. Run vaibe harness available to see the choices supported by your installed version."
+    ],
+    [
+      "How do I share a correction?",
+      "Ask the agent to record a project decision or propose a change to a reusable rule. Review the change before applying it to other projects."
+    ]
+  ],
+  "links": [
+    "CLI guide",
+    "Server setup",
+    "Support",
+    "Contribute",
+    "MIT license"
+  ],
+  "language": "Language"
+}
